@@ -82,6 +82,15 @@ The `deadlockobs.cfg` file adds several keybinds which are useful while observin
 | `I` | Show all UI elements |
 | `J` | Hide replay UI elements |
 | `K` | Show replay UI elements |
+| `KP1` | Free cam - HK left walker |
+| `KP2` | Free cam - HK mid walker |
+| `KP3` | Free cam - HK right walker |
+| `KP4` | Free cam - Left urn deposit |
+| `KP5` | Free cam - Mid boss pit |
+| `KP6` | Free cam - Right urn deposit |
+| `KP7` | Free cam - AM left walker |
+| `KP8` | Free cam - AM mid walker |
+| `KP9` | Free cam - AM right walker |
 
 ## Observing Guide
 
