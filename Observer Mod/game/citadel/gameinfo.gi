@@ -70,7 +70,7 @@
 			// These are optional low-violence paths. They will only get mounted if you're in a low-violence mode.
 			Game_LowViolence	citadel_lv
 
-            Mod     citadel
+			Mod     citadel
             Write   citadel
             Game    citadel/addons
             Game    citadel
@@ -522,13 +522,13 @@
 	{	 
 		"rate"
 		{
-			"min"		"98304"
+			"min"		"133120"
 			"default"	"786432"
 			"max"		"1000000"
 		}
 
 		// Networking - General
-		"sv_minrate"	"98304"
+		"sv_minrate"	"133120"
 		"sv_maxunlag"	"0.500"
 		"sv_maxunlag_player" "0.200"
 		"sv_lagcomp_filterbyviewangle" "false"
@@ -664,7 +664,7 @@
 		"cl_interp_parallel" "1"
 		"parallel_perform_invalidate_physics" "1"
 		"phys_agg_world_compounds" "0"
-
+		"phys_cull_internal_mesh_contacts" "1"
 		"cl_updaterate" "128"
 		"sv_parallel_checktransmit" "2"
 		"net_gather_child_fields_only" "1"
